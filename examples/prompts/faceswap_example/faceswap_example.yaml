@@ -1,0 +1,16 @@
+beautiful young woman
+smiling, happy
+blue summer dress, sneakers
+blonde hair
+classic photo shoot, modeling, 
+beach, sunset, beautiful light,
+---
+text, logo, watermark
+---
+models:
+  - model: juggernautXL_v8Rundiffusion.safetensors
+    performance: Quality
+faceswap:
+  - image: "faceswap_example.jpg"
+    stop_at: 0.9
+    weight: 0.75

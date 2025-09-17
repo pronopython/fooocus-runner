@@ -1,0 +1,10 @@
+group of cats in a swimming pool
+sunglasses, cocktails
+cats are sunbathing, relaxing in pool
+---
+text, logo, watermark
+---
+models:
+  - model: juggernautXL_v8Rundiffusion.safetensors
+    performance: Speed
+    guidance: 7

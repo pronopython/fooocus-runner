@@ -1,0 +1,5 @@
+fooocus_output_dir: ""
+default_base_model: "juggernautXL_v8Rundiffusion.safetensors"
+default_refiner: ""
+generations_per_full_run: 120
+output_format: jpeg

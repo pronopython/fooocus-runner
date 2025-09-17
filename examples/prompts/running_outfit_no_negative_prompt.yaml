@@ -1,0 +1,13 @@
+beautiful young woman
+beautiful face, beauty, lovely
+smiling, happy
+sport leggings, sport top, running shoes
+running in a park
+beautiful light, warm morning light
+---
+models:
+  - model: juggernautXL_v8Rundiffusion.safetensors
+    performance: Speed
+    guidance: 7
+styles: ["MRE Cinematic Dynamic"]
+rating: 4

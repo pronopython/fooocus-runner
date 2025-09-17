@@ -1,0 +1,11 @@
+cat relaxing on a sofa
+sunday morning, warm light,
+villa living room
+---
+text, logo, watermark
+---
+models:
+  - model: juggernautXL_v8Rundiffusion.safetensors
+    performance: Speed
+    guidance: 7
+aspect_ratios: ["19:13"]

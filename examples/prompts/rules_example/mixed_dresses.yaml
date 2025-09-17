@@ -1,0 +1,16 @@
+beautiful young woman
+beautiful face, beauty, lovely
+smiling, happy
+$color$ $dresses$ $shoes$
+$hair$
+classic photo shoot, modeling, 
+park, garden, beautiful light, sunrays, beauty dish softbox
+---
+text, logo, watermark
+---
+models:
+  - model: juggernautXL_v8Rundiffusion.safetensors
+    performance: Speed
+    guidance: 7
+styles: ["Photo Glamour"]
+rating: 4
